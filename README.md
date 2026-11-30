@@ -1,2 +1,3 @@
-# hello-world
-This repository is for practicing the GitHub Flow.
+My name is Zion James.
+I am a full-time student at ECPI University.
+I love to watch football.
